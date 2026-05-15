@@ -1,0 +1,12 @@
+[
+  {
+    "id": "1",
+    "title": "Learn Monorepo",
+    "done": false
+  },
+  {
+    "id": "2",
+    "title": "Setup React Vite",
+    "done": true
+  }
+]
